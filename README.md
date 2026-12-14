@@ -23,10 +23,10 @@ focus:     web, mobile and backend products
 ### How I build
 
 ```mermaid
-flowchart LR
+flowchart TB
     M["📱 Flutter"] <--> B["⚙️ Node.js · NestJS · Spring Boot"]
+    W["🖥️ Angular · React · Next.js"] <-->|WebSockets| B
     B <--> DB[("🗄️ PostgreSQL · MySQL · Firebase")]
-    B <-->|WebSockets| W["🖥️ Angular · React · Next.js"]
 ```
 
 ### Open source lab
