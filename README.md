@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://mzainulhassan.vercel.app"><b>Portfolio</b></a> ·
-  <a href="https://linkedin.com/in/mzainulhassan"><b>LinkedIn</b></a> ·
-  <a href="https://stackoverflow.com/users/10380225"><b>Stack Overflow</b></a> ·
-  <a href="mailto:mzainulhassan7@gmail.com"><b>Email</b></a>
+  <a href="https://mzainulhassan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/mzainulhassan"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://stackoverflow.com/users/10380225"><img src="https://img.shields.io/badge/Stack%20Overflow-f58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
+  <a href="mailto:mzainulhassan7@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-### `> whoami`
+### 👋 `> whoami`
 
 ```yaml
 name:      Muhammad Zain Ul Hassan
@@ -20,16 +20,25 @@ remote:    [Germany, Netherlands, USA, Kuwait]
 focus:     web, mobile and backend products
 ```
 
-### How I build
+### 🎨 Tech stack
 
-```mermaid
-flowchart TB
-    M["📱 Flutter"] <--> B["⚙️ Node.js · NestJS · Spring Boot"]
-    W["🖥️ Angular · React · Next.js"] <-->|WebSockets| B
-    B <--> DB[("🗄️ PostgreSQL · MySQL · Firebase")]
-```
+<p align="center">
+  <b>Frontend</b><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,figma" alt="React, Next.js, Angular, TypeScript, Figma">
+</p>
+<p align="center">
+  <b>Mobile and backend</b><br>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,nestjs,spring" alt="Flutter, Dart, Node.js, NestJS, Spring Boot">
+</p>
+<p align="center">
+  <b>Data</b><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase" alt="PostgreSQL, MySQL, Firebase">
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/RxJS-b7178c?style=flat-square" alt="RxJS"> <img src="https://img.shields.io/badge/Motion-eab308?style=flat-square" alt="Motion"> <img src="https://img.shields.io/badge/WebSockets-0ea5e9?style=flat-square" alt="WebSockets"> <img src="https://img.shields.io/badge/Bluetooth%20LE-2563eb?style=flat-square" alt="Bluetooth LE"> <img src="https://img.shields.io/badge/IoT-16a34a?style=flat-square" alt="IoT"> <img src="https://img.shields.io/badge/OTA%20updates-ea580c?style=flat-square" alt="OTA updates">
+</p>
 
-### Open source lab
+### 🚀 Open source lab
 
 | Project | What it does | Built for |
 | :-- | :-- | :-- |
@@ -38,7 +47,7 @@ flowchart TB
 | 📦 [**E-commerce Order Sync Monitor**](https://github.com/mzainulhassan/ecommerce-order-sync-monitor) | Alerts when an order never reaches the warehouse or accounting | Shopify, WooCommerce |
 | 🧮 [**Accounting Migration Validator**](https://github.com/mzainulhassan/accounting-migration-validator) | Compares old and new exports to the cent | System migrations |
 
-### Product work
+### 💼 Product work
 
 | Build | Stack | Signal |
 | :-- | :-- | :-- |
@@ -48,17 +57,7 @@ flowchart TB
 | 👕 **Custom clothing ordering app** | Angular, Flutter | Web and mobile |
 | ⚡ **Customer portal rebuild** | AngularJS → Angular 9 | 35% faster load time |
 
-### Toolbox
-
-| Layer | Tools |
-| :-- | :-- |
-| **Interface** | React · Next.js · Angular · TypeScript · RxJS · Motion · Figma-to-code |
-| **Mobile** | Flutter · Dart |
-| **Server** | Node.js · NestJS · Spring Boot · WebSockets |
-| **Data** | PostgreSQL · MySQL · Firebase |
-| **Hardware link** | Bluetooth LE · IoT · OTA updates |
-
-### Release notes
+### 🗓️ Release notes
 
 | Version | When | What changed |
 | :-- | :-- | :-- |
@@ -68,3 +67,5 @@ flowchart TB
 | `v1.0` | 2014 to 2018 | B.E. Computer Engineering, **NUST** (College of E&ME) |
 
 <p align="center"><sub>🤝 Open to a conversation. <a href="mailto:mzainulhassan7@gmail.com">Send me an email.</a></sub></p>
+
+<img src="./footer.svg" width="100%" alt="">
