@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Muhammad Zain Ul Hassan, senior full-stack developer. Web, mobile and backend.">
+  <img src="./hero.svg" width="100%" alt="Muhammad Zain Ul Hassan, senior full-stack developer. Web, mobile and backend.">
 </p>
 
 <p align="center">
