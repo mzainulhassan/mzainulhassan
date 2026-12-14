@@ -66,6 +66,13 @@ focus:     web, mobile and backend products
 | `v2.0` | Nov 2018 to Nov 2020 | Associate Software Engineer, **GRID Systems** |
 | `v1.0` | 2014 to 2018 | B.E. Computer Engineering, **NUST** (College of E&ME) |
 
+### 🐍 Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mzainulhassan/mzainulhassan/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/mzainulhassan/mzainulhassan/output/snake.svg" width="100%" alt="Animated snake eating my GitHub contribution graph">
+</picture>
+
 <p align="center"><sub>🤝 Open to a conversation. <a href="mailto:mzainulhassan7@gmail.com">Send me an email.</a></sub></p>
 
 <img src="./footer.svg" width="100%" alt="">
